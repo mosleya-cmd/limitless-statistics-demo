@@ -1,0 +1,18 @@
+/* Limitless Statistics mockup: marks for open items and the reviewer notes. */
+.ls-tbd {
+  background: #fff4cc;
+  color: #5c4400;
+  border-bottom: 2px dashed #b38600;
+  padding: 0 .25em;
+  font-style: italic;
+}
+.xd-price-n.ls-tbd { font-size: 1.6rem; }
+.ls-review {
+  margin: 3rem 0 2rem;
+  padding: 1.25rem 1.5rem;
+  border: 2px dashed #6b6b6b;
+  border-radius: 6px;
+  background: #f6f6f6;
+}
+.ls-review h2 { margin-top: 0; font-size: 1.4rem; }
+.ls-review li { margin-bottom: .4rem; }
